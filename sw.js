@@ -1,4 +1,4 @@
-const CACHE='maharat-v1.1.2';
+const CACHE='maharat-v1.2.0';
 const ROOT=new URL('./',self.registration.scope).href;
 const ASSETS=['manifest.webmanifest','icon-192.png','icon-512.png'].map(p=>new URL(p,ROOT).href);
 // Never serve a redirected response to a navigation request (Safari/WebKit).
